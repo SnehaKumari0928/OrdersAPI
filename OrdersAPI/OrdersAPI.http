@@ -1,0 +1,10 @@
+@OrdersAPI_HostAddress = https://localhost:7114
+
+GET {{OrdersAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{OrdersAPI_HostAddress}}/api/orders
+
+###
